@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-24
+
 ### Security
 
 - Update `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
@@ -36,5 +38,6 @@ the notes of the version's GitHub Release.
 - Every user-facing text in English, French, German and Spanish, and the user
   documentation in the four languages.
 
-[Unreleased]: https://github.com/gboulvin/gladys-Alarm.com/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/gboulvin/gladys-Alarm.com/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/gboulvin/gladys-Alarm.com/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/gboulvin/gladys-Alarm.com/releases/tag/v1.0.0
